@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ГОЛИАФ — Сеть продуктовых магазинов в Тогучинском районе. Свежие продукты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <div class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 8L21 8L19 20L5 20L3 8Z"/><path d="M8 8C8 5 9.5 3 12 3C14.5 3 16 5 16 8"/></svg>
+        </div>
+        <div class="logo-text">
+          <div class="logo-name">Голиаф</div>
+          <div class="logo-sub">Сеть магазинов</div>
+        </div>
+      </a>
+      <div class="header-right" id="headerRight">
+        <nav class="nav">
+          <a href="index.html" class="active">Главная</a>
+          <a href="shops.html">Магазины</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+        <a href="shops.html" class="header-cta">Найти магазин &#8594;</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-tag">
+          <span class="hero-tag-dot"></span>
+          6 магазинов в районе
+        </div>
+        <h1>Свежие продукты <em>каждый день</em></h1>
+        <p class="hero-desc">Сеть магазинов в сёлах Тогучинского района Новосибирской области. Привозим продукты от местных хозяйств и заводов Новосибирской области — без долгих цепочек посредников.</p>
+        <div class="hero-actions">
+          <a href="shops.html" class="btn btn-primary">Посмотреть магазины &#8594;</a>
+          <a href="#promos" class="btn btn-outline">Акции недели</a>
+        </div>
+        <div class="hero-finder">
+          <div class="hero-finder-label">Найти магазин в вашем городе</div>
+          <div class="hero-finder-row">
+            <select id="cityFinder">
+              <option value="">— Выберите город —</option>
+              <option value="toguchin">Тогучин (2 магазина)</option>
+              <option value="shmakovo">Шмаково (1 магазин)</option>
+              <option value="repyevo">Репьево (1 магазин)</option>
+              <option value="other">Гутово, Лебедево (2 магазина)</option>
+            </select>
+            <button onclick="window.location='shops.html'">Найти &#8594;</button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stack">
+        <div class="hero-card hero-card--a">
+          <div class="hero-card-img"><img src="prod_apple.jpg" alt="Яблоки"></div>
+          <div class="hero-card-name">Яблоки красные</div>
+          <div class="hero-card-price">79 ₽<span class="hero-card-old">119 ₽</span></div>
+        </div>
+        <div class="hero-card hero-card--b">
+          <span class="hero-card-badge">−30%</span>
+          <div class="hero-card-img"><img src="prod_bread.jpg" alt="Хлеб"></div>
+          <div class="hero-card-name">Хлеб бородинский</div>
+          <div class="hero-card-price">42 ₽<span class="hero-card-old">59 ₽</span></div>
+        </div>
+        <div class="hero-card hero-card--c">
+          <div class="hero-card-img"><img src="prod_milk.jpg" alt="Молоко"></div>
+          <div class="hero-card-name">Молоко 3,2%</div>
+          <div class="hero-card-price">68 ₽</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVANTAGES -->
+  <section class="section section--white">
+    <div class="section-inner">
+      <div class="section-head fade-in">
+        <div class="section-head-text">
+          <span class="section-kicker">Почему мы</span>
+          <h2 class="section-title">Простые принципы <em>работы</em></h2>
+        </div>
+      </div>
+      <div class="adv-grid">
+        <div class="adv-card fade-in">
+          <div class="adv-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0-18 0"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Свежие поставки</h3>
+          <p>Овощи, мясо, молочка приходят в магазины ежедневно. Контролируем срок годности.</p>
+        </div>
+        <div class="adv-card fade-in">
+          <div class="adv-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2L4 6v6c0 5 3.5 9.5 8 10c4.5-.5 8-5 8-10V6l-8-4z"/></svg>
+          </div>
+          <h3>Местные производители</h3>
+          <p>80% ассортимента — фермерские хозяйства и заводы Новосибирской области. Знаем каждого партнёра в лицо.</p>
+        </div>
+        <div class="adv-card fade-in">
+          <div class="adv-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Удобные часы</h3>
+          <p>Большинство магазинов работают с 8 до 23. Есть точки 24/7 в спальных районах.</p>
+        </div>
+        <div class="adv-card fade-in">
+          <div class="adv-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 12V8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"/><path d="M16 12h4"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Карта лояльности</h3>
+          <p>Бонусы за каждую покупку, спецпредложения участникам и подарки на день рождения.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section section--cream">
+    <div class="section-inner">
+      <div class="section-head fade-in">
+        <div class="section-head-text">
+          <span class="section-kicker">Каталог</span>
+          <h2 class="section-title">Что есть в магазинах</h2>
+          <p class="section-desc">Шесть базовых категорий, которые покрывают потребности обычного похода в магазин.</p>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <a href="shops.html" class="cat-card fade-in">
+          <div class="cat-card-img"><img src="cat_fruits.jpg" alt="Фрукты и овощи"></div>
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-content">
+            <div>
+              <h3>Фрукты и овощи</h3>
+              <div class="cat-card-meta">До 12 видов сезонных овощей</div>
+            </div>
+            <div class="cat-card-arrow">&#8594;</div>
+          </div>
+        </a>
+        <a href="shops.html" class="cat-card fade-in">
+          <div class="cat-card-img"><img src="cat_meat.jpg" alt="Мясо и птица"></div>
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-content">
+            <div>
+              <h3>Мясо и птица</h3>
+              <div class="cat-card-meta">Местные фермерские хозяйства</div>
+            </div>
+            <div class="cat-card-arrow">&#8594;</div>
+          </div>
+        </a>
+        <a href="shops.html" class="cat-card fade-in">
+          <div class="cat-card-img"><img src="cat_dairy.jpg" alt="Молочные продукты"></div>
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-content">
+            <div>
+              <h3>Молочные продукты</h3>
+              <div class="cat-card-meta">Заводы Новосибирска и Бердска</div>
+            </div>
+            <div class="cat-card-arrow">&#8594;</div>
+          </div>
+        </a>
+        <a href="shops.html" class="cat-card fade-in">
+          <div class="cat-card-img"><img src="cat_bakery.jpg" alt="Хлеб и выпечка"></div>
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-content">
+            <div>
+              <h3>Хлеб и выпечка</h3>
+              <div class="cat-card-meta">Свежий привоз дважды в день</div>
+            </div>
+            <div class="cat-card-arrow">&#8594;</div>
+          </div>
+        </a>
+        <a href="shops.html" class="cat-card fade-in">
+          <div class="cat-card-img"><img src="cat_grocery.jpg" alt="Бакалея"></div>
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-content">
+            <div>
+              <h3>Бакалея и крупы</h3>
+              <div class="cat-card-meta">Постоянный ассортимент</div>
+            </div>
+            <div class="cat-card-arrow">&#8594;</div>
+          </div>
+        </a>
+        <a href="shops.html" class="cat-card fade-in">
+          <div class="cat-card-img"><img src="cat_drinks.jpg" alt="Напитки"></div>
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-content">
+            <div>
+              <h3>Напитки</h3>
+              <div class="cat-card-meta">Соки, вода, чай и кофе</div>
+            </div>
+            <div class="cat-card-arrow">&#8594;</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMOS -->
+  <section class="section section--white" id="promos">
+    <div class="section-inner">
+      <div class="section-head fade-in">
+        <div class="section-head-text">
+          <span class="section-kicker">Акции недели</span>
+          <h2 class="section-title">Что подешевело <em>сейчас</em></h2>
+          <p class="section-desc">Скидки на популярные позиции. Действуют во всех магазинах сети до конца недели.</p>
+        </div>
+        <a href="shops.html" class="section-link">Все акции <span>&#8594;</span></a>
+      </div>
+      <div class="promo-grid">
+        <div class="promo-card fade-in">
+          <div class="promo-img">
+            <span class="promo-badge">−25%</span>
+            <img src="promo_chicken.jpg" alt="Куриная грудка">
+          </div>
+          <div class="promo-body">
+            <div class="promo-cat">Мясо и птица</div>
+            <div class="promo-name">Грудка куриная охлаждённая, 1 кг</div>
+            <div class="promo-price-row">
+              <span class="promo-price">269 ₽</span>
+              <span class="promo-old">359 ₽</span>
+            </div>
+            <div class="promo-meta">До воскресенья</div>
+          </div>
+        </div>
+        <div class="promo-card fade-in">
+          <div class="promo-img">
+            <span class="promo-badge">−30%</span>
+            <img src="promo_cheese.jpg" alt="Сыр Российский">
+          </div>
+          <div class="promo-body">
+            <div class="promo-cat">Молочные продукты</div>
+            <div class="promo-name">Сыр Маасдам 45%, 200 г</div>
+            <div class="promo-price-row">
+              <span class="promo-price">139 ₽</span>
+              <span class="promo-old">199 ₽</span>
+            </div>
+            <div class="promo-meta">До воскресенья</div>
+          </div>
+        </div>
+        <div class="promo-card fade-in">
+          <div class="promo-img">
+            <span class="promo-badge">−20%</span>
+            <img src="promo_pasta.jpg" alt="Макароны">
+          </div>
+          <div class="promo-body">
+            <div class="promo-cat">Бакалея</div>
+            <div class="promo-name">Макароны спагетти, 450 г</div>
+            <div class="promo-price-row">
+              <span class="promo-price">79 ₽</span>
+              <span class="promo-old">99 ₽</span>
+            </div>
+            <div class="promo-meta">Весь май</div>
+          </div>
+        </div>
+        <div class="promo-card fade-in">
+          <div class="promo-img">
+            <span class="promo-badge">−40%</span>
+            <img src="promo_juice.jpg" alt="Сок">
+          </div>
+          <div class="promo-body">
+            <div class="promo-cat">Напитки</div>
+            <div class="promo-name">Сок грушевый «Сибирские сады», 1 л</div>
+            <div class="promo-price-row">
+              <span class="promo-price">89 ₽</span>
+              <span class="promo-old">149 ₽</span>
+            </div>
+            <div class="promo-meta">До воскресенья</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORES BAND -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="stores-band fade-in">
+        <div>
+          <span class="section-kicker" style="background:rgba(255,183,3,.15);color:var(--honey-light);">География</span>
+          <h2>Магазины <em>в сёлах района</em></h2>
+          <p>Работаем в Тогучинском районе Новосибирской области. Каждый магазин — это рабочие места для местных жителей.</p>
+          <a href="shops.html" class="btn btn-primary">Все магазины &#8594;</a>
+        </div>
+        <div class="stores-mini">
+          <div class="stores-mini-card">
+            <div class="stores-mini-city">Тогучин</div>
+            <div class="stores-mini-count">2 магазина</div>
+            <div class="stores-mini-addr">ул. Ленина, ул. Гагарина — центр района</div>
+          </div>
+          <div class="stores-mini-card">
+            <div class="stores-mini-city">Шмаково</div>
+            <div class="stores-mini-count">1 магазин</div>
+            <div class="stores-mini-addr">Деревня Шмаково — головной магазин</div>
+          </div>
+          <div class="stores-mini-card">
+            <div class="stores-mini-city">Репьево</div>
+            <div class="stores-mini-count">1 магазин</div>
+            <div class="stores-mini-addr">Село Репьево — на ул. Школьной</div>
+          </div>
+          <div class="stores-mini-card">
+            <div class="stores-mini-city">Гутово · Лебедево</div>
+            <div class="stores-mini-count">2 магазина</div>
+            <div class="stores-mini-addr">Сёла Гутово и Лебедево района</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT FACTS -->
+  <section class="section section--cream">
+    <div class="section-inner">
+      <div class="section-head fade-in">
+        <div class="section-head-text">
+          <span class="section-kicker">О сети</span>
+          <h2 class="section-title">Цифры, которые <em>говорят</em></h2>
+        </div>
+      </div>
+      <div class="facts-grid">
+        <div class="fact-item fade-in">
+          <div class="fact-num">6</div>
+          <div class="fact-label">магазинов в районе</div>
+        </div>
+        <div class="fact-item fade-in">
+          <div class="fact-num">19</div>
+          <div class="fact-label">лет на рынке с 2006 года</div>
+        </div>
+        <div class="fact-item fade-in">
+          <div class="fact-num">80%</div>
+          <div class="fact-label">ассортимента — местные</div>
+        </div>
+        <div class="fact-item fade-in">
+          <div class="fact-num">35+</div>
+          <div class="fact-label">сотрудников в команде</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="cta-band fade-in">
+        <div class="cta-band-inner">
+          <h2>Заходите в ближайший <em>магазин</em></h2>
+          <p>Найдите точку рядом с домом или работой. Свежий привоз каждое утро. Карта постоянного покупателя — на кассе за минуту.</p>
+          <div class="cta-band-actions">
+            <a href="shops.html" class="btn btn-primary">Найти магазин &#8594;</a>
+            <a href="contacts.html" class="btn btn-outline">Связаться с нами</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo-link">
+            <div class="logo-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 8L21 8L19 20L5 20L3 8Z"/><path d="M8 8C8 5 9.5 3 12 3C14.5 3 16 5 16 8"/></svg>
+            </div>
+            <div class="logo-text">
+              <div class="logo-name" style="color:#fff;">Голиаф</div>
+              <div class="logo-sub" style="color:rgba(255,255,255,.5);">Сеть магазинов</div>
+            </div>
+          </a>
+          <p class="footer-brand-text">Сеть продуктовых магазинов в Тогучинском районе Новосибирской области. На рынке с 2006 года, 6 магазинов в районе.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <a href="index.html">Главная</a>
+          <a href="shops.html">Магазины</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="styleguide.html">Стайлгайд</a>
+        </div>
+        <div class="footer-col">
+          <h4>Покупателям</h4>
+          <a href="shops.html">Найти магазин</a>
+          <a href="#promos">Акции недели</a>
+          <a href="contacts.html">Карта лояльности</a>
+          <a href="contacts.html">Сообщить о качестве</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <a href="tel:83834023456">8 (38340) 23-45-67</a>
+          <a href="mailto:info@goliaf-market.ru">info@goliaf-market.ru</a>
+          <span>дер. Шмаково,<br>ул. Центральная, 26А</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2006–2025 «ГОЛИАФ». Все права защищены.</span>
+        <span>Тогучинский район · Новосибирская область</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

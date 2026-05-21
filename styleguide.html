@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стайлгайд — ГОЛИАФ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <div class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 8L21 8L19 20L5 20L3 8Z"/><path d="M8 8C8 5 9.5 3 12 3C14.5 3 16 5 16 8"/></svg>
+        </div>
+        <div class="logo-text">
+          <div class="logo-name">Голиаф</div>
+          <div class="logo-sub">Сеть магазинов</div>
+        </div>
+      </a>
+      <div class="header-right" id="headerRight">
+        <nav class="nav">
+          <a href="index.html">Главная</a>
+          <a href="shops.html">Магазины</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+        <a href="contacts.html" class="header-cta">Связаться &#8594;</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-breadcrumb">
+        <a href="index.html">Главная</a><span>/</span><span>Стайлгайд</span>
+      </div>
+      <h1>Стайл<em>гайд</em></h1>
+      <p>Дизайн-система проекта: цвета, типографика, кнопки, формы и базовые компоненты.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-inner">
+
+      <div class="sg-section">
+        <h2>Цветовая палитра</h2>
+        <p class="sg-desc">Основа — ягодный красный (бренд) и листовой зелёный (свежесть, акценты). Кремовый фон даёт тёплое пространство, а медовый жёлтый отвечает за акции.</p>
+        <div class="sg-grid--colors">
+          <div class="sg-color"><div class="sg-color-swatch" style="background:#d62828;"></div><div class="sg-color-meta"><div class="sg-color-name">Berry</div><div class="sg-color-hex">#D62828</div></div></div>
+          <div class="sg-color"><div class="sg-color-swatch" style="background:#a51c1c;"></div><div class="sg-color-meta"><div class="sg-color-name">Berry Dark</div><div class="sg-color-hex">#A51C1C</div></div></div>
+          <div class="sg-color"><div class="sg-color-swatch" style="background:#52b788;"></div><div class="sg-color-meta"><div class="sg-color-name">Leaf</div><div class="sg-color-hex">#52B788</div></div></div>
+          <div class="sg-color"><div class="sg-color-swatch" style="background:#3a8c64;"></div><div class="sg-color-meta"><div class="sg-color-name">Leaf Dark</div><div class="sg-color-hex">#3A8C64</div></div></div>
+          <div class="sg-color"><div class="sg-color-swatch" style="background:#ffb703;"></div><div class="sg-color-meta"><div class="sg-color-name">Honey</div><div class="sg-color-hex">#FFB703</div></div></div>
+          <div class="sg-color"><div class="sg-color-swatch" style="background:#fff8ec;border:1px solid #f5e3bd;"></div><div class="sg-color-meta"><div class="sg-color-name">Cream</div><div class="sg-color-hex">#FFF8EC</div></div></div>
+          <div class="sg-color"><div class="sg-color-swatch" style="background:#fcefd5;"></div><div class="sg-color-meta"><div class="sg-color-name">Cream Mid</div><div class="sg-color-hex">#FCEFD5</div></div></div>
+          <div class="sg-color"><div class="sg-color-swatch" style="background:#1d1d1f;"></div><div class="sg-color-meta"><div class="sg-color-name">Ink</div><div class="sg-color-hex">#1D1D1F</div></div></div>
+        </div>
+      </div>
+
+      <div class="sg-section">
+        <h2>Типографика</h2>
+        <p class="sg-desc">Связка из современного серифа Fraunces (заголовки, акценты с курсивом) и нейтрального DM Sans (основной текст и интерфейс).</p>
+        <div class="sg-type-row">
+          <div style="font-family:'Fraunces';font-size:3.6rem;font-weight:700;line-height:1.05;">Заголовок H1 <em style="font-style:italic;color:#d62828;">с акцентом</em></div>
+          <div class="sg-type-meta"><span>Fraunces</span><span>700</span><span>58px / 1.05</span></div>
+        </div>
+        <div class="sg-type-row">
+          <div style="font-family:'Fraunces';font-size:2.4rem;font-weight:600;">Заголовок H2 секции</div>
+          <div class="sg-type-meta"><span>Fraunces</span><span>600</span><span>38px / 1.1</span></div>
+        </div>
+        <div class="sg-type-row">
+          <div style="font-family:'Fraunces';font-size:1.4rem;font-weight:600;">Заголовок H3 карточки</div>
+          <div class="sg-type-meta"><span>Fraunces</span><span>600</span><span>22px / 1.2</span></div>
+        </div>
+        <div class="sg-type-row">
+          <div style="font-family:'DM Sans';font-size:1.05rem;line-height:1.65;">Основной абзац — DM Sans Regular. Используется для длинных текстов в карточках, описаниях и в интерфейсе. Размер 16–17 пикселей, межстрочный 1.6–1.65.</div>
+          <div class="sg-type-meta"><span>DM Sans</span><span>400</span><span>17px / 1.65</span></div>
+        </div>
+        <div class="sg-type-row">
+          <div style="display:inline-block;padding:6px 14px;background:#fcefd5;color:#a51c1c;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;">Кикер · надсекционный</div>
+          <div class="sg-type-meta"><span>DM Sans</span><span>600</span><span>12px</span><span>letter-spacing 0.06em</span></div>
+        </div>
+      </div>
+
+      <div class="sg-section">
+        <h2>Кнопки</h2>
+        <p class="sg-desc">Все кнопки скруглены до пилюли. Hover — подсветка и подъём на 2px.</p>
+        <div class="sg-btns">
+          <button class="btn btn-primary">Главное действие</button>
+          <button class="btn btn-secondary">Альтернатива</button>
+          <button class="btn btn-outline">Контурная</button>
+          <button class="btn btn-leaf">Зелёная</button>
+        </div>
+      </div>
+
+      <div class="sg-section">
+        <h2>Поля форм</h2>
+        <p class="sg-desc">Светлая версия. На фокусе — красный бордер.</p>
+        <div class="sg-form-row">
+          <div class="form-group">
+            <label class="form-label">Имя</label>
+            <input type="text" class="form-input" placeholder="Иван">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Тема</label>
+            <select class="form-select">
+              <option>Отзыв о магазине</option>
+              <option>Предложение по поставкам</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="sg-section">
+        <h2>Карточки</h2>
+        <p class="sg-desc">Базовый паттерн карточки магазина и карточки акционного товара.</p>
+        <div class="sg-cards">
+          <div class="promo-card">
+            <div class="promo-img" style="background:linear-gradient(135deg,#fcefd5,#f5e3bd);">
+              <span class="promo-badge">−25%</span>
+            </div>
+            <div class="promo-body">
+              <div class="promo-cat">Категория</div>
+              <div class="promo-name">Пример акционного товара</div>
+              <div class="promo-price-row">
+                <span class="promo-price">269 ₽</span>
+                <span class="promo-old">359 ₽</span>
+              </div>
+              <div class="promo-meta">До воскресенья</div>
+            </div>
+          </div>
+          <div class="shop-card">
+            <div class="shop-img" style="background:linear-gradient(135deg,#fcefd5,#f5e3bd);">
+              <span class="shop-status">Открыт сейчас</span>
+            </div>
+            <div class="shop-body">
+              <div class="shop-city">Пример</div>
+              <div class="shop-addr">ул. Примерная, 1</div>
+              <div class="shop-meta">
+                <div class="shop-meta-row"><span>Пн–Вс: 8:00–22:00</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sg-section">
+        <h2>Сетка и пропорции</h2>
+        <p class="sg-desc">Базовый контейнер 1280px, отступы 28px по краям. Вертикальные отступы секций — 100px на десктопе, 64px на мобильных.</p>
+        <div style="display:flex;gap:14px;align-items:flex-end;padding:20px;background:#fcefd5;border-radius:14px;">
+          <div style="width:8px;height:8px;background:#d62828;border-radius:2px;"></div>
+          <div style="width:16px;height:16px;background:#d62828;border-radius:2px;"></div>
+          <div style="width:24px;height:24px;background:#d62828;border-radius:2px;"></div>
+          <div style="width:32px;height:32px;background:#d62828;border-radius:4px;"></div>
+          <div style="width:48px;height:48px;background:#d62828;border-radius:6px;"></div>
+          <div style="width:64px;height:64px;background:#d62828;border-radius:8px;"></div>
+          <div style="width:96px;height:96px;background:#d62828;border-radius:12px;"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo-link">
+            <div class="logo-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 8L21 8L19 20L5 20L3 8Z"/><path d="M8 8C8 5 9.5 3 12 3C14.5 3 16 5 16 8"/></svg>
+            </div>
+            <div class="logo-text">
+              <div class="logo-name" style="color:#fff;">Голиаф</div>
+              <div class="logo-sub" style="color:rgba(255,255,255,.5);">Сеть магазинов</div>
+            </div>
+          </a>
+          <p class="footer-brand-text">Сеть продуктовых магазинов в Тогучинском районе Новосибирской области. На рынке с 2006 года, 6 магазинов в районе.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <a href="index.html">Главная</a>
+          <a href="shops.html">Магазины</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="styleguide.html">Стайлгайд</a>
+        </div>
+        <div class="footer-col">
+          <h4>Покупателям</h4>
+          <a href="shops.html">Найти магазин</a>
+          <a href="index.html#promos">Акции недели</a>
+          <a href="contacts.html">Карта лояльности</a>
+          <a href="contacts.html">Сообщить о качестве</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <a href="tel:83834023456">8 (38340) 23-45-67</a>
+          <a href="mailto:info@goliaf-market.ru">info@goliaf-market.ru</a>
+          <span>дер. Шмаково,<br>ул. Центральная, 26А</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2006–2025 «ГОЛИАФ». Все права защищены.</span>
+        <span>Тогучинский район · Новосибирская область</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
